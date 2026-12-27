@@ -27,4 +27,4 @@ Permanent locked character repository for **JERIN Rahman**, so any future chat c
 ## Source
 Built 2026-12-27 from Noman's `JERIN_Only_A2Z_Complete_Compressed.pdf` (108 pages: 83 image/sheet pages + contents/cover + 22-page bible, pages 87–108).
 
-Private repository — character reference material, not for public distribution.
+Public repository — anyone with the link can view and load the character in another chat.
